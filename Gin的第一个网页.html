@@ -1,0 +1,83 @@
+<!DOCTYPE html> <!--左边这个代码是 HTML5 的文档类型声明，它告诉浏览器当前页面是使用 HTML5 规范编写的，
+HTML5 是最新的 HTML 版本，拥有更多的功能和优化，因此推荐在新的 Web 页面中使用它。
+在 HTML 文档中，<!DOCTYPE> 声明通常是文档的第一行，位于 <html> 标签之前。 -->
+<html lang="zh-CN"> <!-- 左边这个代码 是HTML文档根元素上的一个重要属性，
+    用于指定文档的主要语言为简体中文（中国大陆地区）。-->
+  <head>
+    <meta charset="utf-8"><!--<meta charset="utf-8"> 是HTML文档中非常重要的一个元标签，用于指定网页的字符编码。
+主要作用
+字符编码声明：告诉浏览器使用UTF-8编码来解析和显示页面内容
+
+防止乱码：确保各种语言字符（包括中文、日文、韩文、表情符号等）正确显示
+
+国际化支持：UTF-8支持全球几乎所有语言的字符-->
+    <meta name="viewport" content="width=device-width, initial-scale=1" /><!--<meta name="viewport"> 标签的作用
+<meta name="viewport" content="width=device-width, initial-scale=1"> 是响应式网页设计的关键标签，
+用于控制移动设备上的页面显示。
+
+主要作用
+响应式布局：确保网页在不同设备上正确缩放和显示
+
+移动端适配：防止移动浏览器自动缩放页面导致内容过小
+
+用户体验：提供适合移动设备的浏览体验
+Viewport 属性详解
+width=device-width - 设置视口宽度等于设备宽度
+
+initial-scale=1.0 - 设置初始缩放级别为100%
+
+user-scalable=no - 禁止用户缩放（谨慎使用）
+
+minimum-scale=1.0 - 设置最小缩放级别
+
+maximum-scale=1.0 - 设置最大缩放级别-->
+    <title>No pain , no gain </title><!--title 属性规定关于元素的额外信息。
+    这些信息通常会在鼠标移到元素上时显示一段工具提示文本（tooltip text）。-->
+    <style>  
+      body {
+      
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="
+        background-color: #e7e7e7;
+        text-align: center;
+        margin: 30px;
+        ">
+        <img src="https://n.sinaimg.cn/sinakd20230426s/160/w480h480/20230426/200b-21253dd00f7fa41832002b3422c0b752.jpg" alt="Maywheather" width="80 px" height="80 px">
+        <!--<img> 标签定义 HTML 页面中的图像。<img> 标签有两个必需的属性：src 和 alt。
+        注释：从技术上讲，图像并不会插入 HTML 页面中，而是链接到 HTML 页面上。<img> 标签的作用是为被引用的图像创建占位符。
+        提示：通过在 <a> 标签中嵌套 <img> 标签，给图像添加到另一个文档的链接。
+        图片中的 alt 属性是在图片不能正常显示时出现的文本提示。图片中的 title 属性是在鼠标在移动到元素上的文本提示。-->
+    </div>
+    <div style="
+        max-width: 700px; 
+        margin: 30px auto;
+        padding: 15px;
+        line-height: 1.7;
+        text-align: center;">
+    <!--块盒子是默认占满全屏在电脑端不好看所以要搞个max-width来限制它，
+    marin:30px auto意思是这个盒子距离其他盒子的外边距上下都是30个像素，auto是浏览器计算左右边距相等也就是相当于居中了
+    再设置个内边距padding是15个像素这样再手机端就不会贴边
+    文字间行高设置稍微高一点好看一点这里设置是1.7倍-->
+        <p>Hard work , dedication .</p>
+        <p>Hard work , dedication .</p>
+        <p>Hard work , dedication .</p>
+        <p>Hard work , dedication .</p>
+        <p>Hard work , dedication .</p>
+    </div>
+    <div style="
+        background-color: #e7e7e7;
+        text-align: center;
+        padding: 40px;
+        font-size: 16px;
+        ">
+        <p>My Page</p>
+        <a href="https://www.bilibili.com">友情链接</a>
+
+    </div>
+    
+  </body>
+</html>
